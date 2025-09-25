@@ -7,7 +7,7 @@ It allows users to chat with an AI, execute quick tasks, view history, and exper
 
 ## Features
 
-- Chat with NovaAgent (powered by GPT-4-Turbo)
+- Chat with NovaAgent (powered by GPT-2.5/gemini)
 - Quick task buttons for common tasks
 - Light/Dark mode toggle
 - Minimal and modern UI design
@@ -98,3 +98,4 @@ NovaAgent/
 - Built upon **AutoGPT-Next-Web** template by ElricLiu
 - Rebranded and enhanced as **NovaAgent**
 - Uses **Next.js**, **React**, **TypeScript**, **Axios**, and **OpenAI API**
+
