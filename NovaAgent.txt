@@ -1,0 +1,49 @@
+Project Name: NovaAgent
+
+Overview:
+NovaAgent is a minimal AI assistant that allows users to interact with GPT-4-Turbo via a web-based interface. 
+It provides a modern, minimal UI with light/dark mode support, quick task buttons, chat functionality, and history tracking.
+
+Technologies Used:
+- Next.js 14 (React framework)
+- TypeScript (type safety and modular code)
+- React (UI components)
+- Axios (HTTP requests to OpenAI API)
+- OpenAI GPT-4-Turbo (AI model)
+- CSS for styling, including light/dark mode
+
+Project Features:
+- Chat with AI: Send messages and receive AI responses in real-time.
+- Quick tasks: Predefined prompts for common actions (organize, summarize, story, etc.).
+- Light/Dark mode toggle.
+- History sidebar: Tracks AI responses for quick reference.
+- Info panel: Shows AI persona and usage instructions.
+- Minimal, modern UI with rounded buttons, soft shadows, and console-like chat bubbles.
+
+Preparation & Modifications:
+1. Started with AutoGPT-Next-Web repository as base.
+2. Rebranded project name and app title to NovaAgent.
+3. Updated default AI persona and prompts.
+4. Simplified the UI for a clean, visually appealing layout.
+5. Added multiple UI options: chat window, task buttons, info panel, sidebar.
+6. Applied light + dark theme support via CSS.
+7. Cleaned unused/demo files, keeping the codebase minimal.
+8. Updated package.json scripts to allow standalone running: npm run dev, npm run build, npm start.
+9. Added README and .env.example for easy setup.
+10. Ensured the project runs fully in English, using GPT-4-Turbo for responses.
+
+How it Works:
+1. User enters a message in the chat window or clicks a quick task button.
+2. The app sends the message to OpenAI API using Axios.
+3. The AI responds with content based on GPT-4-Turbo model.
+4. The response is displayed in a chat bubble in the chat window.
+5. History sidebar stores previous AI responses for reference.
+6. Light/Dark theme toggle allows switching UI appearance.
+
+Notes:
+- The project is standalone and does not require Vercel for deployment.
+- All configuration is done via `.env.local` for API keys and model selection.
+- Designed to be minimal yet extendable for future features.
+
+Author:
+UDAY KUMAR NATTETI
