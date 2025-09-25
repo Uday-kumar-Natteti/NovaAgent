@@ -9,7 +9,7 @@ Technologies Used:
 - TypeScript (type safety and modular code)
 - React (UI components)
 - Axios (HTTP requests to OpenAI API)
-- OpenAI GPT-4-Turbo (AI model)
+- OpenAI GPT-2.5 / gemini (AI model)
 - CSS for styling, including light/dark mode
 
 Project Features:
@@ -30,12 +30,12 @@ Preparation & Modifications:
 7. Cleaned unused/demo files, keeping the codebase minimal.
 8. Updated package.json scripts to allow standalone running: npm run dev, npm run build, npm start.
 9. Added README and .env.example for easy setup.
-10. Ensured the project runs fully in English, using GPT-4-Turbo for responses.
+10. Ensured the project runs fully in English, using GPT-2.5 for responses.
 
 How it Works:
 1. User enters a message in the chat window or clicks a quick task button.
 2. The app sends the message to OpenAI API using Axios.
-3. The AI responds with content based on GPT-4-Turbo model.
+3. The AI responds with content based on GPT-2.5 model.
 4. The response is displayed in a chat bubble in the chat window.
 5. History sidebar stores previous AI responses for reference.
 6. Light/Dark theme toggle allows switching UI appearance.
@@ -47,3 +47,4 @@ Notes:
 
 Author:
 UDAY KUMAR NATTETI
+
